@@ -1,0 +1,48 @@
+{
+    "cursos": [
+        {
+            "id": 1,
+            "nome": "Desenvolvimento de sistemas",
+            "disciplinas": ["WEB III", "PAM II", "BD"],
+            "carga-horaria":1200
+        },
+        {
+            "id": 2,
+            "nome": "Adiministração",
+            "disciplinas": ["Planejamento e Organização de Rotinas de Departamento Pessoal Prática", "Legislação Empresarial", "Processos Logísticos Empresariais"],
+            "carga-horaria":1200
+        },
+        {
+            "id": 3,
+            "nome": "Eletrotécnica",
+            "disciplinas": ["Eletrônica Aplicada", "Eletricidade Aplicada", "Sistemas de Energia Renováve"],
+            "carga-horaria":1200
+        },
+        {
+            "id": 4,
+            "nome": "Mecânica",
+            "disciplinas": ["Aplicativos Informatizados", "Desenho Técnico Mecânico", "Elementos de Máquina"],
+            "carga-horaria":1200
+        },
+        {
+            "id": 5,
+            "nome": "Mecatrônica",
+            "disciplinas": ["Mecanismos Mecatrônicos ", "Eletrônica Digita", "Hidráulica e Pneumática"],
+            "carga-horaria":1200
+        }
+    ],
+    "professores":[
+        {
+            "id":1, "nome":"Molinari"
+        },
+        {
+            "id":2, "nome":"Alicia"
+        },
+        {
+            "id":3, "nome":"Rovilson"
+        },
+        {
+            "id":3, "nome":"Cidade"
+        }
+    ]
+}
